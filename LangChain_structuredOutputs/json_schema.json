@@ -1,0 +1,10 @@
+{
+    "title": "student",
+    "description" : "Schema describing a student record",
+    "type": "object",
+    "properties": {
+        "name": {"type": "string"},
+        "age": {"type": "integer"}
+    },
+    "required": ["name"]
+}
