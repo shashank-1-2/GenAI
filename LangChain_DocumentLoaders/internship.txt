@@ -1,0 +1,10 @@
+National Nuclear & High-Energy Instrumentation Research Centre, Western India
+Role: FPGA and Embedded Software Intern
+Duration: Summer 2026 (2 Months)
+
+Project Summary:
+- Engineered heterogeneous FPGA-SoC data acquisition and control pipelines across mid-range and high-end programmable logic platforms.
+- Built and customized Embedded Linux distributions using the Yocto Project, configuring device trees, root filesystems, and user-space drivers.
+- Integrated soft-core and hard-core ARM processors with custom AXI4-Lite/AXI4-Stream peripherals using UIO and memory-mapped registers.
+- Validated multi-gigabit JESD204B/C high-speed ADC/DAC transceiver links for real-time RF signal capture.
+- Offloaded time-critical deterministic interrupt routines onto a bare-metal soft processor to eliminate OS scheduling jitter alongside the main Linux application core.

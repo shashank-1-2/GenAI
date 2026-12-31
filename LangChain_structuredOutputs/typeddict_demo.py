@@ -1,4 +1,4 @@
-# Terminal commands (PowerShell, inside LangChain_Prompts):
+# Terminal commands (PowerShell, inside LangChain_StructuredOutputs):
 # 1. .\venv\Scripts\Activate.ps1
 # 2. python typeddict_demo.py
 # 3. Type 'exit' to quit

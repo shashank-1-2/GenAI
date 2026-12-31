@@ -1,4 +1,4 @@
-# Terminal commands (PowerShell, inside LangChain_outputParsers):
+# Terminal commands (PowerShell, inside LangChain_Runnables):
 # 1. python -m venv venv
 # 2. .\venv\Scripts\Activate.ps1
 # 3. pip install langchain-core langchain-google-genai python-dotenv
